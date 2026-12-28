@@ -1,0 +1,38 @@
+uint64_t _AppDelegate_application_didFinishLaunchingWithOptions(uint64_t x0, uint64_t x1, uint64_t x2, uint64_t x3) {
+    uint64_t local_58, local_50;
+    extern uint64_t global, global, global, global, global, global, global, global, global;
+    uint64_t v1 = global;
+    uint64_t v2 = objc_retain(x3) ;
+    uint64_t v3 = objc_retainAutoreleasedReturnValue(objc_msgSend_processInfo(v1  /* NSProcessInfo */ )) ; 
+    objc_msgSend_isMacCatalystApp(v3  ); 
+    objc_release(v3) ;
+    uint64_t v4 = global;
+    uint64_t v5 = objc_retainAutoreleasedReturnValue(objc_msgSend_standardUserDefaults(v4  /* NSUserDefaults */ )) ; 
+    local_58 = global;
+    uint64_t v6 = global;
+    uint64_t v7 = objc_retainAutoreleasedReturnValue(objc_msgSend_numberWithInt(v6  /* NSNumber */ )) ; 
+    local_50 = v7;
+    uint64_t v8 = global;
+    uint64_t v9 = objc_retainAutoreleasedReturnValue(objc_msgSend_dictionaryWithObjects_forKeys_count(v8  /* NSDictionary */ )) ; 
+    objc_msgSend_registerDefaults(v5  ); 
+    objc_release(v9) ;
+    objc_release(v7) ;
+    objc_release(v5) ;
+    objc_msgSend_setupAppNotifications(x0  ); 
+    objc_msgSend_setupBackgroundTasksWithLaunchOptions(x0  ); 
+    objc_release(v2) ;
+    uint64_t v10 = global;
+    uint64_t v11 = objc_retainAutoreleasedReturnValue(objc_msgSend_currentNotificationCenter(v10  /* UNUserNotificationCenter */ )) ; 
+    objc_msgSend_setDelegate(v11  ); 
+    objc_release(v11) ;
+    uint64_t v12 = global;
+    objc_msgSend_request(v12  /* Permissions */ ); 
+    uint64_t v13 = objc_opt_new(global /* SubscribeTask */) ;
+    objc_msgSend_setTask(x0  ); 
+    objc_release(v13) ;
+    uint64_t v14 = global;
+    uint64_t v15 = objc_retainAutoreleasedReturnValue(objc_msgSend_sharedScheduler(v14  /* TaskScheduler */ )) ; 
+    objc_msgSend_registerTasks(v15  ); 
+    objc_release(v15) ;
+    return 1;
+}

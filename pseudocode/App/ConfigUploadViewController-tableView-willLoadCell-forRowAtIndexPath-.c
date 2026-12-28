@@ -1,0 +1,33 @@
+uint64_t _ConfigUploadViewController_tableView_willLoadCell_forRowAtIndexPath(uint64_t x0, uint64_t x1, uint64_t x2, uint64_t x3) {
+    extern uint64_t global, global;
+    uint64_t v1 = global;
+    uint64_t v2 = objc_retain(x3) ;
+    uint64_t v3 = objc_retainAutoreleasedReturnValue(objc_msgSend_systemFontOfSize(v1  /* UIFont */ )) ; 
+    uint64_t v4 = objc_retainAutoreleasedReturnValue(objc_msgSend_textLabel(v2  )) ; 
+    objc_msgSend_setFont(v4  ); 
+    objc_release(v4) ;
+    objc_release(v3) ;
+    uint64_t v5 = global;
+    uint64_t v6 = objc_retainAutoreleasedReturnValue(objc_msgSend_systemFontOfSize(v5  /* UIFont */ )) ; 
+    uint64_t v7 = objc_retainAutoreleasedReturnValue(objc_msgSend_detailTextLabel(v2  )) ; 
+    objc_msgSend_setFont(v7  ); 
+    objc_release(v7) ;
+    objc_release(v6) ;
+    uint64_t v8 = global;
+    uint64_t v9 = objc_retainAutoreleasedReturnValue(objc_msgSend_appTextLabelTextColor(v8  /* UIColor */ )) ; 
+    uint64_t v10 = objc_retainAutoreleasedReturnValue(objc_msgSend_textLabel(v2  )) ; 
+    objc_msgSend_setTextColor(v10  ); 
+    objc_release(v10) ;
+    objc_release(v9) ;
+    uint64_t v11 = global;
+    uint64_t v12 = objc_retainAutoreleasedReturnValue(objc_msgSend_appDetailLabelTextColor(v11  /* UIColor */ )) ; 
+    uint64_t v13 = objc_retainAutoreleasedReturnValue(objc_msgSend_detailTextLabel(v2  )) ; 
+    objc_msgSend_setTextColor(v13  ); 
+    objc_release(v13) ;
+    objc_release(v12) ;
+    uint64_t v14 = global;
+    uint64_t v15 = objc_retainAutoreleasedReturnValue(objc_msgSend_appTableCellBackgroundColor(v14  /* UIColor */ )) ; 
+    objc_msgSend_setBackgroundColor(v2  ); 
+    objc_release(v2) ;
+    return objc_release(v15) ; 
+}

@@ -1,0 +1,36 @@
+uint64_t _TodayViewController_setupTableView(uint64_t x0) {
+    uint64_t local_58, local_50, local_40, local_38;
+    extern uint64_t global, global, global, global, global;
+    code_ptr_t local_48;
+    uint64_t v1 = objc_alloc(global /* UITableView */) ;
+    uint64_t v2 = objc_msgSend_initWithFrame_style(v1  ); 
+    objc_opt_class(global /* ExtensionServerCell */) ;
+    uint64_t v3 = objc_opt_class(global /* ExtensionServerCell */) ;
+    uint64_t v4 = objc_retainAutoreleasedReturnValue(NSStringFromClass(v3) ) ;
+    objc_msgSend_registerClass_forCellReuseIdentifier(v2  ); 
+    objc_release(v4) ;
+    objc_msgSend_setContentInset(v2  ); 
+    objc_msgSend_setSeparatorInset(v2  ); 
+    objc_msgSend_setDataSource(v2  ); 
+    objc_msgSend_setDelegate(v2  ); 
+    uint64_t v5 = global;
+    uint64_t v6 = objc_retainAutoreleasedReturnValue(objc_msgSend_clearColor(v5  /* UIColor */ )) ; 
+    objc_msgSend_setBackgroundColor(v2  ); 
+    objc_release(v6) ;
+    objc_msgSend_setSeparatorStyle(v2  ); 
+    objc_msgSend_setTableView(x0  ); 
+    uint64_t v7 = objc_retainAutoreleasedReturnValue(objc_msgSend_view(x0  )) ; 
+    objc_msgSend_addSubview(v7  ); 
+    objc_release(v7) ;
+    local_58 = (uint64_t)&_NSConcreteStackBlock /* 0, import pointer */;
+    local_50 = global;
+    local_48 = entry;
+    local_40 = (uint64_t)&global;
+    local_38 = x0;
+    objc_unsafeClaimAutoreleasedReturnValue(objc_msgSend_mas_makeConstraints(v2  )) ; 
+    uint64_t v8 = objc_opt_new(global /* UILongPressGestureRecognizer */) ;
+    objc_msgSend_addTarget_action(v8  ); 
+    objc_msgSend_addGestureRecognizer(v2  ); 
+    objc_release(v8) ;
+    return objc_release(v2) ; 
+}
