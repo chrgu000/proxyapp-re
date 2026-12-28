@@ -1,10 +1,10 @@
 {
-  "source_ipa": "decrypted/ProxyApp-2.2.93-decrypted.ipa",
+  "source_ipa": "samples/ProxyApp.ipa",
   "binaries": {
     "Extensions/Shortcuts.appex/Shortcuts": {
       "path": "Extensions/Shortcuts.appex/Shortcuts",
       "size": 159712,
-      "cryptid": 0,
+      "crypt": 0,
       "segments": [],
       "linked_libraries": [
         "/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)",
@@ -63,7 +63,7 @@
     "Frameworks/libswift_Concurrency.dylib": {
       "path": "Frameworks/libswift_Concurrency.dylib",
       "size": 417072,
-      "cryptid": 0,
+      "crypt": 0,
       "segments": [],
       "linked_libraries": [
         "@rpath/libswift_Concurrency.dylib (compatibility version 1.0.0, current version 5.7.2)",
@@ -98,7 +98,7 @@
     "PlugIns/Intents.appex/Intents": {
       "path": "PlugIns/Intents.appex/Intents",
       "size": 3058000,
-      "cryptid": 0,
+      "crypt": 0,
       "segments": [],
       "linked_libraries": [
         "/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)",
@@ -972,8 +972,8 @@
         "px_componentsSeparatedByCharactersInSet:",
         "px_componentsWithString:",
         "px_cryptNetworkDataWithOperation:key:ivBytes:inputBytes:inputLength:outputPrefixLength:",
-        "px_decryptedNetworkData",
-        "px_encryptedNetworkData",
+        "px_sampleNetworkData",
+        "px_originalNetworkData",
         "px_flattenedToSingleLine",
         "px_fragmentEncode",
         "px_githubRawURL",
@@ -2391,7 +2391,7 @@
     "PlugIns/PacketTunnel.appex/PacketTunnel": {
       "path": "PlugIns/PacketTunnel.appex/PacketTunnel",
       "size": 9057280,
-      "cryptid": 0,
+      "crypt": 0,
       "segments": [],
       "linked_libraries": [
         "/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)",
@@ -5669,8 +5669,8 @@
         "px_componentsWithString:",
         "px_consumePrefixLength:",
         "px_cryptNetworkDataWithOperation:key:ivBytes:inputBytes:inputLength:outputPrefixLength:",
-        "px_decryptedNetworkData",
-        "px_encryptedNetworkData",
+        "px_sampleNetworkData",
+        "px_originalNetworkData",
         "px_flattenedToSingleLine",
         "px_githubRawURL",
         "px_httpHeaderItem",
@@ -11318,7 +11318,7 @@
     "PlugIns/Today.appex/Today": {
       "path": "PlugIns/Today.appex/Today",
       "size": 905472,
-      "cryptid": 0,
+      "crypt": 0,
       "segments": [],
       "linked_libraries": [
         "/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)",
@@ -12094,8 +12094,8 @@
         "px_URLWithString:",
         "px_componentsWithString:",
         "px_cryptNetworkDataWithOperation:key:ivBytes:inputBytes:inputLength:outputPrefixLength:",
-        "px_decryptedNetworkData",
-        "px_encryptedNetworkData",
+        "px_sampleNetworkData",
+        "px_originalNetworkData",
         "px_githubRawURL",
         "px_httpHeaderItem",
         "px_isEncryptedNetworkData",
@@ -13654,7 +13654,7 @@
     "PlugIns/WidgetExtension.appex/WidgetExtension": {
       "path": "PlugIns/WidgetExtension.appex/WidgetExtension",
       "size": 406144,
-      "cryptid": 0,
+      "crypt": 0,
       "segments": [],
       "linked_libraries": [
         "/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)",
@@ -13726,7 +13726,7 @@
     "ProxyApp": {
       "path": "ProxyApp",
       "size": 8227904,
-      "cryptid": 0,
+      "crypt": 0,
       "segments": [],
       "linked_libraries": [
         "/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)",
@@ -17463,8 +17463,8 @@
         "px_componentsSeparatedByCharactersInSet:",
         "px_componentsWithString:",
         "px_cryptNetworkDataWithOperation:key:ivBytes:inputBytes:inputLength:outputPrefixLength:",
-        "px_decryptedNetworkData",
-        "px_encryptedNetworkData",
+        "px_sampleNetworkData",
+        "px_originalNetworkData",
         "px_executing",
         "px_finished",
         "px_flattenedToSingleLine",

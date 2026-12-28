@@ -126,7 +126,7 @@
   "MinimumOSVersion": "13.0",
   "NSPhotoLibraryAddUsageDescription": "Photo library access is needed to save QR codes for sharing your configuration.",
   "CFBundleName": "ProxyApp",
-  "CFBundleShortVersionString": "2.2.93",
+  "CFBundleShortVersionString": "1.0.0",
   "NSLocalNetworkUsageDescription": "Local network access is needed to remotely manage your configuration files on your local network.",
   "UIBackgroundModes": [
     "processing"

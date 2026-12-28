@@ -1,9 +1,9 @@
 # 01 · 二进制清单
 
-证据：`re/scripts/inventory.py` → `re/inventory/summary.json`（`otool -l/-L/-ov`、`nm -m`）；
+依据：`re/scripts/inventory.py` → `re/inventory/summary.json`（`otool -l/-L/-ov`、`nm -m`）；
 函数数与入口：zword `preview-function-inventory` / `decompile --entry`（`re/scripts/decompile_key.py`）。
 
-| 二进制 | 大小 | cryptid | 入口 | 函数数* | 扩展点 / Principal |
+| 二进制 | 大小 | crypt | 入口 | 函数数* | 扩展点 / Principal |
 |---|---|---|---|---|---|
 | `ProxyApp`（主程序） | 8,227,904 | 0 | `0x10017f50c` | 27,095 | —（`UIApplicationMain` → `AppDelegate`） |
 | `PlugIns/PacketTunnel.appex/PacketTunnel` | 9,057,280 | 0 | `0x10053ae94` | 30,969 | `com.apple.networkextension.packet-tunnel` / `PXPacketTunnelProvider` |
@@ -13,7 +13,7 @@
 | `Extensions/Shortcuts.appex/Shortcuts` | 159,712 | 0 | `0x10000dd7c` | 490 | AppIntents |
 | `Frameworks/libswift_Concurrency.dylib` | 417,072 | 0 | — | — | 系统 Swift 运行时，非自有代码 |
 
-\* zword discovery-only 计数（`runtime_table` 证据：`macho_function_starts` + ObjC 元数据），含未命名函数；不是 sweep 全量结果。
+\* zword discovery-only 计数（`runtime_table` 依据：`macho_function_starts` + ObjC 元数据），含未命名函数；不是 sweep 全量结果。
 
 ## 依赖要点
 

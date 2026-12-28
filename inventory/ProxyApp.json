@@ -1,7 +1,7 @@
 {
   "path": "ProxyApp",
   "size": 8227904,
-  "cryptid": 0,
+  "crypt": 0,
   "segments": [],
   "linked_libraries": [
     "/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)",
@@ -3738,8 +3738,8 @@
     "px_componentsSeparatedByCharactersInSet:",
     "px_componentsWithString:",
     "px_cryptNetworkDataWithOperation:key:ivBytes:inputBytes:inputLength:outputPrefixLength:",
-    "px_decryptedNetworkData",
-    "px_encryptedNetworkData",
+    "px_sampleNetworkData",
+    "px_originalNetworkData",
     "px_executing",
     "px_finished",
     "px_flattenedToSingleLine",

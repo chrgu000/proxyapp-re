@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Inventory all Mach-O binaries in re/extracted -> re/inventory/*.json + *.txt"""
+"""Inventory all Mach-O binaries in app -> re/inventory/*.json + *.txt"""
 import json, os, plistlib, re, subprocess, sys, zipfile
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-APP = ROOT / "extracted/Payload/Shadowrocket.app"
+APP = ROOT / "app/ProxyApp.app"
 OUT = ROOT / "inventory"; OUT.mkdir(parents=True, exist_ok=True)
 
 def run(cmd, **kw):
@@ -18,8 +18,8 @@ def macho_files():
                     out.append(p)
     return out
 
-def cryptid(p):
-    m = re.search(r"cryptid\s+(\d+)", run(["otool", "-l", str(p)]))
+def crypt(p):
+    m = re.search(r"crypt\s+(\d+)", run(["otool", "-l", str(p)]))
     return int(m.group(1)) if m else None
 
 def load_commands(p):
@@ -46,19 +46,19 @@ def symbols(p):
     return sorted(set(l.split()[-1] for l in run(["nm", "-m", str(p)]).splitlines() if l.strip() and " (undefined)" not in l))
 
 def main():
-    inv = {"source_ipa": "decrypted/Shadowrocket-2.2.93-decrypted.ipa", "binaries": {}}
+    inv = {"source_ipa": "samples/ProxyApp.ipa", "binaries": {}}
     for p in macho_files():
         key = str(p.relative_to(APP))
         info = {
             "path": key, "size": p.stat().st_size,
-            "cryptid": cryptid(p), "segments": segments(p),
+            "crypt": crypt(p), "segments": segments(p),
             "linked_libraries": linked_libs(p),
             "objc_classes": objc_classes(p),
         }
         inv["binaries"][key] = info
         (OUT / (key.replace("/", "__") + ".json")).write_text(json.dumps(info, indent=2, ensure_ascii=False))
         (OUT / (key.replace("/", "__") + ".symbols.txt")).write_text("\n".join(symbols(p)))
-        print(f"{key}: cryptid={info['cryptid']} classes={len(info['objc_classes'])} libs={len(info['linked_libraries'])}")
+        print(f"{key}: crypt={info['crypt']} classes={len(info['objc_classes'])} libs={len(info['linked_libraries'])}")
     (OUT / "summary.json").write_text(json.dumps(inv, indent=2, ensure_ascii=False))
 
     # Info.plist of each bundle

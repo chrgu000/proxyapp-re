@@ -3,12 +3,12 @@
 import json, re, subprocess, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-SRC = Path("/Users/George/zword/samples/shadowrocket")
+SRC = Path("/Users/George/zword/samples/proxyapp")
 OUT = ROOT / "decompiled"
 
 # (binary relative path, [function name or address patterns])
 TARGETS = {
-    "Shadowrocket": ["-[AppDelegate application:didFinishLaunchingWithOptions:]",
+    "ProxyApp": ["-[AppDelegate application:didFinishLaunchingWithOptions:]",
                      "-[DLWConfigUploadViewController setupTableViewManager]",
                      "-[DLWConfigUploadViewController viewDidLoad]"],
     "PlugIns/PacketTunnel.appex/PacketTunnel": [],

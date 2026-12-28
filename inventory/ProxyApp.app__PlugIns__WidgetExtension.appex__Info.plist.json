@@ -9,7 +9,7 @@
   "BuildMachineOSBuild": "26B123",
   "DTPlatformName": "iphoneos",
   "CFBundlePackageType": "XPC!",
-  "CFBundleShortVersionString": "2.2.93",
+  "CFBundleShortVersionString": "1.0.0",
   "CFBundleSupportedPlatforms": [
     "iPhoneOS"
   ],

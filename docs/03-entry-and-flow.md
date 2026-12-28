@@ -1,6 +1,6 @@
 # 03 · 入口与启动流程
 
-证据：zword `decompile --entry`（`re/decompiled/<二进制>/entry.c`）与 `-[AppDelegate application:didFinishLaunchingWithOptions:]`（`0x100094f1c`）。
+依据：zword `decompile --entry`（`re/decompiled/<二进制>/entry.c`）与 `-[AppDelegate application:didFinishLaunchingWithOptions:]`（`0x100094f1c`）。
 
 ## 主程序
 
@@ -26,7 +26,7 @@ entry 0x10017f50c
 | Intents `0x1001a2054` | `NSExtensionMain()` | `IntentHandler` |
 | Shortcuts `0x10000dd7c` | `NSExtensionMain()` | AppIntents |
 
-## 运行时数据流（推断，待反编译验证）
+## 运行时数据流（推断，待伪代码验证）
 
 ```
 主程序 UI（PX*ViewController）
@@ -38,4 +38,4 @@ PacketTunnel：PXPacketTunnelProvider
 订阅：BGTask（subscribe/config/module）→ 远程拉取 → 写回配置
 ```
 
-验证路径：反编译 `PXPacketTunnelProvider` 的 `startTunnelWithOptions:completionHandler:`、`+[NETunnelProviderManager ...]` 调用点、`ADNSRequest` 类（见 `04-findings.md` TODO）。
+验证路径：伪代码 `PXPacketTunnelProvider` 的 `startTunnelWithOptions:completionHandler:`、`+[NETunnelProviderManager ...]` 调用点、`ADNSRequest` 类（见 `04-findings.md` TODO）。

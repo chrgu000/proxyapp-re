@@ -1,7 +1,7 @@
 {
   "path": "Extensions/Shortcuts.appex/Shortcuts",
   "size": 159712,
-  "cryptid": 0,
+  "crypt": 0,
   "segments": [],
   "linked_libraries": [
     "/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)",
