@@ -156,7 +156,7 @@
     }
   },
   "NSLocationWhenInUseUsageDescription": "Location access is required to detect Wi-Fi network names for automatic routing configuration.",
-  "CFBundleVersion": "3488",
+  "CFBundleVersion": "1",
   "CFBundleDevelopmentRegion": "en",
   "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
   "CFBundleURLTypes": [

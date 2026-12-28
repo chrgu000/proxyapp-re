@@ -20,7 +20,7 @@ re/
 ├── inventory/                # 每个二进制的 JSON 清单 + symbols.txt + Info.plist JSON
 ├── decompiled/               # zword 伪代码伪代码 .c（按二进制分目录，文件名含地址）
 ├── app/                # 参考 IPA 解压产物（re/app/ProxyApp.app/）
-├── Payload/                  # 旧解压产物（已参考，sample，可与 extracted 对比）
+├── Payload/                  # 旧解压产物（旧产物）
 └── decompiled_setupTableViewManager.c   # 早期单函数伪代码（历史遗留）
 ```
 

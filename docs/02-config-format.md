@@ -46,6 +46,6 @@
 - `com.exampleauthor.ProxyApp.subscribe`（订阅更新）
 - `com.exampleauthor.ProxyApp.config`（注：原文为 `com.exampleauthor.ProxyApp.config`）
 - `com.exampleauthor.ProxyApp.module`（模块更新）
-- 第 4 个标识见 `re/inventory/extracted__Payload__ProxyApp.app__Info.plist.json`。
+- 第 4 个标识见 `re/inventory/ProxyApp.app__Info.plist.json`。
 
 `UIBackgroundModes` 仅 `processing`。订阅 URL 判定见伪代码：`-[NSString(HTTPHeader) isSubscribeURL]`（`re/decompiled/ProxyApp/0x*_isSubscribeURL_*.c`）。
