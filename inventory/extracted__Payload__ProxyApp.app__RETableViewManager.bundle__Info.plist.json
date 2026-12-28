@@ -1,0 +1,27 @@
+{
+  "BuildMachineOSBuild": "26B123",
+  "CFBundleDevelopmentRegion": "en",
+  "CFBundleIdentifier": "org.cocoapods.RETableViewManager",
+  "CFBundleInfoDictionaryVersion": "6.0",
+  "CFBundleName": "RETableViewManager",
+  "CFBundlePackageType": "BNDL",
+  "CFBundleShortVersionString": "1.6.0",
+  "CFBundleSignature": "????",
+  "CFBundleSupportedPlatforms": [
+    "iPhoneOS"
+  ],
+  "CFBundleVersion": "1",
+  "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+  "DTPlatformBuild": "23C57",
+  "DTPlatformName": "iphoneos",
+  "DTPlatformVersion": "26.2",
+  "DTSDKBuild": "23C57",
+  "DTSDKName": "iphoneos26.2",
+  "DTXcode": "2630",
+  "DTXcodeBuild": "17C529",
+  "MinimumOSVersion": "7.0",
+  "UIDeviceFamily": [
+    1,
+    2
+  ]
+}

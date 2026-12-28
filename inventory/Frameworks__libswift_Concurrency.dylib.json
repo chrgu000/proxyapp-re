@@ -1,0 +1,35 @@
+{
+  "path": "Frameworks/libswift_Concurrency.dylib",
+  "size": 417072,
+  "cryptid": 0,
+  "segments": [],
+  "linked_libraries": [
+    "@rpath/libswift_Concurrency.dylib (compatibility version 1.0.0, current version 5.7.2)",
+    "/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)",
+    "/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1300.32.0)",
+    "/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1319.0.0)",
+    "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation (compatibility version 150.0.0, current version 1949.0.0)",
+    "@rpath/libswiftCore.dylib (compatibility version 1.0.0, current version 5.7.0)"
+  ],
+  "objc_classes": [
+    "SwiftNativeNSObject",
+    "_TtCs17DispatchQueueShim",
+    "_TtCs25CheckedContinuationCanary",
+    "_TtCs9MainActor",
+    "_isDeallocating",
+    "_noteAssociatedObjects",
+    "_setWeaklyReferenced",
+    "_tryRetain",
+    "allocWithZone:",
+    "allowsWeakReference",
+    "automaticallyNotifiesObserversForKey:",
+    "autorelease",
+    "dealloc",
+    "initWithCoder:",
+    "refCounts",
+    "release",
+    "retain",
+    "retainCount",
+    "retainWeakReference"
+  ]
+}

@@ -1,0 +1,3 @@
+__ZN7dastrie7builderIPKcxNS_19doublearray5_traitsEE9comp_freqERKNS4_12unigram_freqES7_
+__ZZN7dastrie19doublearray5_traits8chunk_idEvE2id
+__mh_execute_header
