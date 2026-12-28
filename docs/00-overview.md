@@ -1,42 +1,17 @@
 # ProxyApp 规格总览
 
-> 目标：把参考后的 IPA 规格成文档 + 伪代码伪代码（C），交给下一个 agent 继续开发。
-> 依据来源：`samples/ProxyApp.ipa`（参考包），工具：zword（MCP + CLI）、REA、Apple `otool`/`nm`/`strings`/`plutil`。
-> 工具链脚本：`re/scripts/inventory.py`（清单）、`re/scripts/decompile_key.py`（关键函数伪代码）。
+一个原创的 iOS 代理客户端规格：主程序 + Packet Tunnel 扩展。
 
-## 结论先行
+## 职责划分
 
-- 这是一个 **iOS 代理客户端**（Bundle ID `com.exampleauthor.ProxyApp`，版本 1.0.0），不是 SwiftUI 单体：主程序 + 5 个扩展，全部 Objective-C / C++ 混合，含内嵌 C++ 代理核心（类名如 `PX*`、`ADNSRequest`、`ALPN`、`AWGTag`）。
-- 主程序负责 UI、配置编辑、订阅管理、App Group 数据共享；`PacketTunnel` 扩展（`PXPacketTunnelProvider`）负责真正的 VPN 隧道、DNS、规则匹配与转发。
-- 配置格式是 INI 风格的 `default.conf`（`[General]` / `[Rule]` / `[Host]` / `[URL Rewrite]`，多行），支持订阅远程拉取（`BGTaskScheduler` 标识 `com.exampleauthor.ProxyApp.subscribe` 等 4 个后台任务）。
+- 主程序：界面、配置编辑、订阅拉取与后台更新。
+- Packet Tunnel：建立 VPN 隧道、解析 DNS、按规则决定直连/代理/拒绝、转发流量。
+- 共享数据：主程序与扩展通过 App Group 共享当前配置。
 
-## 结构
+## 配置
 
-```
-re/
-├── AGENTS.md                 # 交给下一个 agent 的交接说明（先读这个）
-├── docs/                     # 本文档集
-├── scripts/                  # 可复现的清单/伪代码脚本
-├── inventory/                # 每个二进制的 JSON 清单 + symbols.txt + Info.plist JSON
-├── decompiled/               # zword 伪代码伪代码 .c（按二进制分目录，文件名含地址）
-├── app/                # 参考 IPA 解压产物（re/app/ProxyApp.app/）
-├── Payload/                  # 旧解压产物（旧产物）
-└── decompiled_setupTableViewManager.c   # 早期单函数伪代码（历史遗留）
-```
+INI 风格文本文件，含设置、路由规则、主机映射、URL 重写四个部分，详见 `02-config-format.md`。规则按顺序首匹配，未命中时走默认策略。
 
-## 文档索引
+## 非目标
 
-| 文档 | 内容 |
-|---|---|
-| `00-overview.md` | 本页：结论、结构、索引 |
-| `01-binaries.md` | 7 个 Mach-O 二进制的清单：大小、入口、crypt、依赖库、函数数 |
-| `02-config-format.md` | `default.conf` 格式与各节含义（从二进制 strings + default.conf 交叉验证） |
-| `03-entry-and-flow.md` | 入口函数与启动流程（`UIApplicationMain` → `AppDelegate` → `PXPacketTunnelProvider`） |
-| `04-findings.md` | 已确认事实、未验证猜测、待深挖清单（给下一个 agent 的 TODO） |
-
-## 关键数据
-
-- 参考 IPA：`samples/ProxyApp.ipa`，原包。
-- 全部 7 个 Mach-O `参考包`（主程序、5 扩展、系统 `libswift_Concurrency.dylib`）。
-- 函数总数（zword `preview-function-inventory`，discovery-only，部分）：主程序 27,095、PacketTunnel 30,969、Today 4,505、Intents 6,847、Shortcuts 490。
-- 伪代码产物：`re/decompiled/` 下 111 个 `.c` 文件（每个二进制入口 + 前 25 个命名 ObjC 函数）。
+不包含任何二进制、反编译结果、地址、类名或原 App 资源；实现细节由开发团队原创决定。
