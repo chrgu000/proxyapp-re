@@ -1,0 +1,992 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00F203492CC129188DA128ED /* ProxyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 822B0DDAE0A3471932637640 /* ProxyCore */; };
+		0AD1CD2C01C1818765918E79 /* ProxyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 67C0151BEED132BF6AAEF18F /* ProxyCore */; };
+		0F47C834179C337F59487E46 /* default.conf in Resources */ = {isa = PBXBuildFile; fileRef = C4C65A0300C12674075E25E1 /* default.conf */; };
+		49D6E45AF9440A2AAB9387BE /* ProxyShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CEBD58C686AC5601FF52E2A /* ProxyShortcuts.swift */; };
+		50A6AE02331922E8EA790B14 /* TodayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907449AA039C0E0EB600BC5F /* TodayViewController.swift */; };
+		5483D31907DF9B1EB85D91CB /* MoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C455F92FB4B7EB520FE2F5A3 /* MoreView.swift */; };
+		614A541E07E027F4D5AF8028 /* IntentHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C96581CC95BECA8747C85E56 /* IntentHandler.swift */; };
+		61E15EDAC8C31D19292BD90A /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F13E9C3F0E5A7BBACE3D8FC1 /* AppModel.swift */; };
+		7034A0C2F5A8CDC56360D73A /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 097285BB4EF5D3115F7F09BF /* PacketTunnelProvider.swift */; };
+		78A95A10347CC1B140B7F878 /* ConfigView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1E8FDA371D27540241879A /* ConfigView.swift */; };
+		7B896A95FABC3CE26ECEDE2F /* ProxyAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29FD859C257ABEAAB69F3AE2 /* ProxyAppApp.swift */; };
+		8136D34BE5D20B9D3F95E14F /* ProxyWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B5B30A3D97FC264387DCFA97 /* ProxyWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8B71F895F74E16DA92D557DE /* ProxyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 67BD7D3FAEAC9B5370F79EB5 /* ProxyCore */; };
+		96F5590AB7F40D4C856171AD /* NodesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD30D2E9C2B8B83F5456368C /* NodesView.swift */; };
+		A048B65B3CF2566DEBA2175A /* ProxyToday.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6633F2BDE0D8275D5331A1B8 /* ProxyToday.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A8B145419DDADF7440D11A33 /* ProxyCore in Frameworks */ = {isa = PBXBuildFile; productRef = B3DD60155A8038AB4A56D8A6 /* ProxyCore */; };
+		AB808FC6FBA5DB69260AD642 /* PacketTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FE274B16256054C197609357 /* PacketTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B9F36BB14E14C79BA503D91A /* ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85C88B67D996F666636D035D /* ConnectView.swift */; };
+		BAA5451BC45581F9EE6C75C3 /* ProxyIntents.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F860363FA4A92CE859EB3B39 /* ProxyIntents.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D08F51A3AB26B0DFAF66073B /* ProxyShortcuts.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 76D12804628359CF8AE14288 /* ProxyShortcuts.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D30E7DF25E3A04FDE4E8235E /* ProxyWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0469189C54BBD07D16D07E6A /* ProxyWidget.swift */; };
+		DB4A1A23E1D1D97BF573254F /* ProxyCore in Frameworks */ = {isa = PBXBuildFile; productRef = DDC8FD622DBCC401E497589A /* ProxyCore */; };
+		E665BB6CFCDB906610B01AAC /* ProxyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 0589F16EF65B41AFA6DA37A4 /* ProxyCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2B8DDC710BD3430C82E5C684 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7FA5FB810CD14E3EF2830B5F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C707902F2AC99A166223934F;
+			remoteInfo = PacketTunnel;
+		};
+		300DA703782563EB3567317B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7FA5FB810CD14E3EF2830B5F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EC09915B69FB0E1F7902A493;
+			remoteInfo = ProxyIntents;
+		};
+		BA074242C46355A8ED98E8E0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7FA5FB810CD14E3EF2830B5F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 87C7AB0C1B675FF67A6D6364;
+			remoteInfo = ProxyShortcuts;
+		};
+		CCC6DB9CDF872009E141AB92 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7FA5FB810CD14E3EF2830B5F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A8809DA7DD2C1DEB14DDC36A;
+			remoteInfo = ProxyToday;
+		};
+		DBD347616613493CF9631AA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7FA5FB810CD14E3EF2830B5F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6D1F9FC283FE29EB1540CF07;
+			remoteInfo = ProxyWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		18983BA864E985F5D52307F7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AB808FC6FBA5DB69260AD642 /* PacketTunnel.appex in Embed Foundation Extensions */,
+				8136D34BE5D20B9D3F95E14F /* ProxyWidget.appex in Embed Foundation Extensions */,
+				A048B65B3CF2566DEBA2175A /* ProxyToday.appex in Embed Foundation Extensions */,
+				BAA5451BC45581F9EE6C75C3 /* ProxyIntents.appex in Embed Foundation Extensions */,
+				D08F51A3AB26B0DFAF66073B /* ProxyShortcuts.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0071ABD49857430F31B434C9 /* ProxyToday.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ProxyToday.entitlements; sourceTree = "<group>"; };
+		00C1F54C13CC59F92739A777 /* ProxyWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ProxyWidget.entitlements; sourceTree = "<group>"; };
+		0235538D05FCD58BB88004AB /* ProxyApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ProxyApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0469189C54BBD07D16D07E6A /* ProxyWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxyWidget.swift; sourceTree = "<group>"; };
+		097285BB4EF5D3115F7F09BF /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		0CEBD58C686AC5601FF52E2A /* ProxyShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxyShortcuts.swift; sourceTree = "<group>"; };
+		260F652092507B252F00C972 /* ProxyIntents.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ProxyIntents.entitlements; sourceTree = "<group>"; };
+		29FD859C257ABEAAB69F3AE2 /* ProxyAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxyAppApp.swift; sourceTree = "<group>"; };
+		33F369C7DAFFAA70F3D484DF /* ProxyShortcuts.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ProxyShortcuts.entitlements; sourceTree = "<group>"; };
+		4A1E8FDA371D27540241879A /* ConfigView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigView.swift; sourceTree = "<group>"; };
+		663246B20C540DFDB3A3653A /* ProxyApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ProxyApp.entitlements; sourceTree = "<group>"; };
+		6633F2BDE0D8275D5331A1B8 /* ProxyToday.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ProxyToday.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		76D12804628359CF8AE14288 /* ProxyShortcuts.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ProxyShortcuts.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		85C88B67D996F666636D035D /* ConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectView.swift; sourceTree = "<group>"; };
+		907449AA039C0E0EB600BC5F /* TodayViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayViewController.swift; sourceTree = "<group>"; };
+		95FE700B0225935FECEFC8B9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AD30D2E9C2B8B83F5456368C /* NodesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodesView.swift; sourceTree = "<group>"; };
+		B5B30A3D97FC264387DCFA97 /* ProxyWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ProxyWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA8C67B45FCD8D39DEAFA661 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C2BF11EBEE71A147B3321E71 /* ProxyCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ProxyCore; path = ProxyCore; sourceTree = SOURCE_ROOT; };
+		C455F92FB4B7EB520FE2F5A3 /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
+		C4C65A0300C12674075E25E1 /* default.conf */ = {isa = PBXFileReference; path = default.conf; sourceTree = "<group>"; };
+		C96581CC95BECA8747C85E56 /* IntentHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentHandler.swift; sourceTree = "<group>"; };
+		CBD13EB5AA823E060109DFC5 /* PacketTunnel.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PacketTunnel.entitlements; sourceTree = "<group>"; };
+		CFEE1F371648B4162398D0F3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D3D6DB38EFE74ADA3D94DF00 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		EF5C063A725B07CB7B19654C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F13E9C3F0E5A7BBACE3D8FC1 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		F4A6F9D797B2B19D8B84BD4A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F860363FA4A92CE859EB3B39 /* ProxyIntents.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ProxyIntents.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE274B16256054C197609357 /* PacketTunnel.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PacketTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0ACDA84806779827033A65B4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A8B145419DDADF7440D11A33 /* ProxyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3559DCAAF7D3A7EA0BECE73A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B71F895F74E16DA92D557DE /* ProxyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6FF2BC6D7CA822413F268E6F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB4A1A23E1D1D97BF573254F /* ProxyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91899A80204278D56425775F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0AD1CD2C01C1818765918E79 /* ProxyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3A92A5E61A180154064A4FD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00F203492CC129188DA128ED /* ProxyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1BFAF96ADA16C2DA80C8DBB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E665BB6CFCDB906610B01AAC /* ProxyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		234A06D95BEC012FD01031D2 /* ProxyToday */ = {
+			isa = PBXGroup;
+			children = (
+				F4A6F9D797B2B19D8B84BD4A /* Info.plist */,
+				0071ABD49857430F31B434C9 /* ProxyToday.entitlements */,
+				907449AA039C0E0EB600BC5F /* TodayViewController.swift */,
+			);
+			path = ProxyToday;
+			sourceTree = "<group>";
+		};
+		41BB88F9F406199D5494FDEF /* PacketTunnel */ = {
+			isa = PBXGroup;
+			children = (
+				EF5C063A725B07CB7B19654C /* Info.plist */,
+				CBD13EB5AA823E060109DFC5 /* PacketTunnel.entitlements */,
+				097285BB4EF5D3115F7F09BF /* PacketTunnelProvider.swift */,
+			);
+			path = PacketTunnel;
+			sourceTree = "<group>";
+		};
+		44001A9BA515B91FB3D644DB /* ProxyWidget */ = {
+			isa = PBXGroup;
+			children = (
+				CFEE1F371648B4162398D0F3 /* Info.plist */,
+				00C1F54C13CC59F92739A777 /* ProxyWidget.entitlements */,
+				0469189C54BBD07D16D07E6A /* ProxyWidget.swift */,
+			);
+			path = ProxyWidget;
+			sourceTree = "<group>";
+		};
+		49CFB7F3A8DD44B9313FC99D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE274B16256054C197609357 /* PacketTunnel.appex */,
+				0235538D05FCD58BB88004AB /* ProxyApp.app */,
+				F860363FA4A92CE859EB3B39 /* ProxyIntents.appex */,
+				76D12804628359CF8AE14288 /* ProxyShortcuts.appex */,
+				6633F2BDE0D8275D5331A1B8 /* ProxyToday.appex */,
+				B5B30A3D97FC264387DCFA97 /* ProxyWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		595D788ECA667769169FCFE4 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				C2BF11EBEE71A147B3321E71 /* ProxyCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		5AD9D5CBF4CCF0B93C2DFDDC /* ProxyIntents */ = {
+			isa = PBXGroup;
+			children = (
+				95FE700B0225935FECEFC8B9 /* Info.plist */,
+				C96581CC95BECA8747C85E56 /* IntentHandler.swift */,
+				260F652092507B252F00C972 /* ProxyIntents.entitlements */,
+			);
+			path = ProxyIntents;
+			sourceTree = "<group>";
+		};
+		6A0900D55E71617CF150D7F5 /* ProxyApp */ = {
+			isa = PBXGroup;
+			children = (
+				F13E9C3F0E5A7BBACE3D8FC1 /* AppModel.swift */,
+				4A1E8FDA371D27540241879A /* ConfigView.swift */,
+				85C88B67D996F666636D035D /* ConnectView.swift */,
+				BA8C67B45FCD8D39DEAFA661 /* Info.plist */,
+				C455F92FB4B7EB520FE2F5A3 /* MoreView.swift */,
+				AD30D2E9C2B8B83F5456368C /* NodesView.swift */,
+				663246B20C540DFDB3A3653A /* ProxyApp.entitlements */,
+				29FD859C257ABEAAB69F3AE2 /* ProxyAppApp.swift */,
+			);
+			path = ProxyApp;
+			sourceTree = "<group>";
+		};
+		E11E45BB1A64D83C568EF3B2 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C4C65A0300C12674075E25E1 /* default.conf */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F4DC7647CDACD11EA806CCBC = {
+			isa = PBXGroup;
+			children = (
+				595D788ECA667769169FCFE4 /* Packages */,
+				41BB88F9F406199D5494FDEF /* PacketTunnel */,
+				6A0900D55E71617CF150D7F5 /* ProxyApp */,
+				5AD9D5CBF4CCF0B93C2DFDDC /* ProxyIntents */,
+				FF36438B724B931B54D99ECE /* ProxyShortcuts */,
+				234A06D95BEC012FD01031D2 /* ProxyToday */,
+				44001A9BA515B91FB3D644DB /* ProxyWidget */,
+				E11E45BB1A64D83C568EF3B2 /* Resources */,
+				49CFB7F3A8DD44B9313FC99D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FF36438B724B931B54D99ECE /* ProxyShortcuts */ = {
+			isa = PBXGroup;
+			children = (
+				D3D6DB38EFE74ADA3D94DF00 /* Info.plist */,
+				33F369C7DAFFAA70F3D484DF /* ProxyShortcuts.entitlements */,
+				0CEBD58C686AC5601FF52E2A /* ProxyShortcuts.swift */,
+			);
+			path = ProxyShortcuts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2300A5AA6E7BFEFBD7C0D1ED /* ProxyApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC03B67BCA3C49D1F9E3F538 /* Build configuration list for PBXNativeTarget "ProxyApp" */;
+			buildPhases = (
+				AF5D1EED56C2B32DDC71C5A4 /* Sources */,
+				10B98D457F0F97F4FB6A9818 /* Resources */,
+				3559DCAAF7D3A7EA0BECE73A /* Frameworks */,
+				18983BA864E985F5D52307F7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C4AF7000670A7653D7E85327 /* PBXTargetDependency */,
+				91D3CB68B7ED115C80B4E952 /* PBXTargetDependency */,
+				0234FDFB646FD33AC6DEAE2D /* PBXTargetDependency */,
+				DEB54A7CBA6B8E70C1A5A5D8 /* PBXTargetDependency */,
+				84890811FACA52810EF89A5C /* PBXTargetDependency */,
+			);
+			name = ProxyApp;
+			packageProductDependencies = (
+				67BD7D3FAEAC9B5370F79EB5 /* ProxyCore */,
+			);
+			productName = ProxyApp;
+			productReference = 0235538D05FCD58BB88004AB /* ProxyApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6D1F9FC283FE29EB1540CF07 /* ProxyWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8D4B94447CF2CC9C3E0D6F47 /* Build configuration list for PBXNativeTarget "ProxyWidget" */;
+			buildPhases = (
+				A9C1CEE54A2DB2AFACE35961 /* Sources */,
+				6FF2BC6D7CA822413F268E6F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ProxyWidget;
+			packageProductDependencies = (
+				DDC8FD622DBCC401E497589A /* ProxyCore */,
+			);
+			productName = ProxyWidget;
+			productReference = B5B30A3D97FC264387DCFA97 /* ProxyWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		87C7AB0C1B675FF67A6D6364 /* ProxyShortcuts */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0AA305B9AB1E5448B2A27B49 /* Build configuration list for PBXNativeTarget "ProxyShortcuts" */;
+			buildPhases = (
+				C4864FB6CE6C5DD56D0611F0 /* Sources */,
+				C3A92A5E61A180154064A4FD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ProxyShortcuts;
+			packageProductDependencies = (
+				822B0DDAE0A3471932637640 /* ProxyCore */,
+			);
+			productName = ProxyShortcuts;
+			productReference = 76D12804628359CF8AE14288 /* ProxyShortcuts.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A8809DA7DD2C1DEB14DDC36A /* ProxyToday */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9590D15EEC46D54329C486F6 /* Build configuration list for PBXNativeTarget "ProxyToday" */;
+			buildPhases = (
+				4471BE3E0C5003654E5881E1 /* Sources */,
+				0ACDA84806779827033A65B4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ProxyToday;
+			packageProductDependencies = (
+				B3DD60155A8038AB4A56D8A6 /* ProxyCore */,
+			);
+			productName = ProxyToday;
+			productReference = 6633F2BDE0D8275D5331A1B8 /* ProxyToday.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		C707902F2AC99A166223934F /* PacketTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C08BF5A2BB29F160D521D06F /* Build configuration list for PBXNativeTarget "PacketTunnel" */;
+			buildPhases = (
+				4C8175F7133F38B4DA387631 /* Sources */,
+				91899A80204278D56425775F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PacketTunnel;
+			packageProductDependencies = (
+				67C0151BEED132BF6AAEF18F /* ProxyCore */,
+			);
+			productName = PacketTunnel;
+			productReference = FE274B16256054C197609357 /* PacketTunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		EC09915B69FB0E1F7902A493 /* ProxyIntents */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 48511848D75717DA75E11CDE /* Build configuration list for PBXNativeTarget "ProxyIntents" */;
+			buildPhases = (
+				8BE5DD671BE402285173E198 /* Sources */,
+				E1BFAF96ADA16C2DA80C8DBB /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ProxyIntents;
+			packageProductDependencies = (
+				0589F16EF65B41AFA6DA37A4 /* ProxyCore */,
+			);
+			productName = ProxyIntents;
+			productReference = F860363FA4A92CE859EB3B39 /* ProxyIntents.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7FA5FB810CD14E3EF2830B5F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					2300A5AA6E7BFEFBD7C0D1ED = {
+						ProvisioningStyle = Automatic;
+					};
+					6D1F9FC283FE29EB1540CF07 = {
+						ProvisioningStyle = Automatic;
+					};
+					87C7AB0C1B675FF67A6D6364 = {
+						ProvisioningStyle = Automatic;
+					};
+					A8809DA7DD2C1DEB14DDC36A = {
+						ProvisioningStyle = Automatic;
+					};
+					C707902F2AC99A166223934F = {
+						ProvisioningStyle = Automatic;
+					};
+					EC09915B69FB0E1F7902A493 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 7306E97FDC8838264957D050 /* Build configuration list for PBXProject "ProxyApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F4DC7647CDACD11EA806CCBC;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AE7AE4F8F26FA6D83EF2571A /* XCLocalSwiftPackageReference "ProxyCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 49CFB7F3A8DD44B9313FC99D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2300A5AA6E7BFEFBD7C0D1ED /* ProxyApp */,
+				C707902F2AC99A166223934F /* PacketTunnel */,
+				6D1F9FC283FE29EB1540CF07 /* ProxyWidget */,
+				A8809DA7DD2C1DEB14DDC36A /* ProxyToday */,
+				EC09915B69FB0E1F7902A493 /* ProxyIntents */,
+				87C7AB0C1B675FF67A6D6364 /* ProxyShortcuts */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		10B98D457F0F97F4FB6A9818 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F47C834179C337F59487E46 /* default.conf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4471BE3E0C5003654E5881E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				50A6AE02331922E8EA790B14 /* TodayViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C8175F7133F38B4DA387631 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7034A0C2F5A8CDC56360D73A /* PacketTunnelProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BE5DD671BE402285173E198 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				614A541E07E027F4D5AF8028 /* IntentHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9C1CEE54A2DB2AFACE35961 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D30E7DF25E3A04FDE4E8235E /* ProxyWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF5D1EED56C2B32DDC71C5A4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				61E15EDAC8C31D19292BD90A /* AppModel.swift in Sources */,
+				78A95A10347CC1B140B7F878 /* ConfigView.swift in Sources */,
+				B9F36BB14E14C79BA503D91A /* ConnectView.swift in Sources */,
+				5483D31907DF9B1EB85D91CB /* MoreView.swift in Sources */,
+				96F5590AB7F40D4C856171AD /* NodesView.swift in Sources */,
+				7B896A95FABC3CE26ECEDE2F /* ProxyAppApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4864FB6CE6C5DD56D0611F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49D6E45AF9440A2AAB9387BE /* ProxyShortcuts.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0234FDFB646FD33AC6DEAE2D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A8809DA7DD2C1DEB14DDC36A /* ProxyToday */;
+			targetProxy = CCC6DB9CDF872009E141AB92 /* PBXContainerItemProxy */;
+		};
+		84890811FACA52810EF89A5C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 87C7AB0C1B675FF67A6D6364 /* ProxyShortcuts */;
+			targetProxy = BA074242C46355A8ED98E8E0 /* PBXContainerItemProxy */;
+		};
+		91D3CB68B7ED115C80B4E952 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6D1F9FC283FE29EB1540CF07 /* ProxyWidget */;
+			targetProxy = DBD347616613493CF9631AA1 /* PBXContainerItemProxy */;
+		};
+		C4AF7000670A7653D7E85327 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C707902F2AC99A166223934F /* PacketTunnel */;
+			targetProxy = 2B8DDC710BD3430C82E5C684 /* PBXContainerItemProxy */;
+		};
+		DEB54A7CBA6B8E70C1A5A5D8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EC09915B69FB0E1F7902A493 /* ProxyIntents */;
+			targetProxy = 300DA703782563EB3567317B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0504BCE1D40D54CF4E6CC129 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ProxyShortcuts/ProxyShortcuts.entitlements;
+				INFOPLIST_FILE = ProxyShortcuts/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client.shortcuts;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2C44EF1E6774AEA436455308 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ProxyIntents/ProxyIntents.entitlements;
+				INFOPLIST_FILE = ProxyIntents/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client.intents;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2EEEC070361A624E7DEB9625 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PacketTunnel/PacketTunnel.entitlements;
+				INFOPLIST_FILE = PacketTunnel/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client.tunnel;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3B2C04C048A83ABF8204E23D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		61964906422627D2EF266198 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ProxyApp/ProxyApp.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = ProxyApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		85079FEE79CFD4C3BADA773B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ProxyIntents/ProxyIntents.entitlements;
+				INFOPLIST_FILE = ProxyIntents/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client.intents;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8B8FCE81C675A6DD3F42DB9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PacketTunnel/PacketTunnel.entitlements;
+				INFOPLIST_FILE = PacketTunnel/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client.tunnel;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8E46F9A31ADCE2E4D6FB0EB2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ProxyWidget/ProxyWidget.entitlements;
+				INFOPLIST_FILE = ProxyWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		968536026032B5419B77FC16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ProxyToday/ProxyToday.entitlements;
+				INFOPLIST_FILE = ProxyToday/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client.today;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CA5DB2A498D0C92E7C9B873E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ProxyToday/ProxyToday.entitlements;
+				INFOPLIST_FILE = ProxyToday/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client.today;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CF027E7CE33583E2EDEEFAA7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DA1CC4CDE782A62B82050166 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ProxyShortcuts/ProxyShortcuts.entitlements;
+				INFOPLIST_FILE = ProxyShortcuts/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client.shortcuts;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E1235AC64124D075CD8C8C70 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ProxyWidget/ProxyWidget.entitlements;
+				INFOPLIST_FILE = ProxyWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EFF7C0D30C6FE917F257A19E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ProxyApp/ProxyApp.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = ProxyApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.proxyapp.client;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0AA305B9AB1E5448B2A27B49 /* Build configuration list for PBXNativeTarget "ProxyShortcuts" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA1CC4CDE782A62B82050166 /* Debug */,
+				0504BCE1D40D54CF4E6CC129 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		48511848D75717DA75E11CDE /* Build configuration list for PBXNativeTarget "ProxyIntents" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85079FEE79CFD4C3BADA773B /* Debug */,
+				2C44EF1E6774AEA436455308 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7306E97FDC8838264957D050 /* Build configuration list for PBXProject "ProxyApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B2C04C048A83ABF8204E23D /* Debug */,
+				CF027E7CE33583E2EDEEFAA7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8D4B94447CF2CC9C3E0D6F47 /* Build configuration list for PBXNativeTarget "ProxyWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E46F9A31ADCE2E4D6FB0EB2 /* Debug */,
+				E1235AC64124D075CD8C8C70 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9590D15EEC46D54329C486F6 /* Build configuration list for PBXNativeTarget "ProxyToday" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				968536026032B5419B77FC16 /* Debug */,
+				CA5DB2A498D0C92E7C9B873E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C08BF5A2BB29F160D521D06F /* Build configuration list for PBXNativeTarget "PacketTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2EEEC070361A624E7DEB9625 /* Debug */,
+				8B8FCE81C675A6DD3F42DB9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EC03B67BCA3C49D1F9E3F538 /* Build configuration list for PBXNativeTarget "ProxyApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EFF7C0D30C6FE917F257A19E /* Debug */,
+				61964906422627D2EF266198 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AE7AE4F8F26FA6D83EF2571A /* XCLocalSwiftPackageReference "ProxyCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ProxyCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0589F16EF65B41AFA6DA37A4 /* ProxyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProxyCore;
+		};
+		67BD7D3FAEAC9B5370F79EB5 /* ProxyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProxyCore;
+		};
+		67C0151BEED132BF6AAEF18F /* ProxyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProxyCore;
+		};
+		822B0DDAE0A3471932637640 /* ProxyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProxyCore;
+		};
+		B3DD60155A8038AB4A56D8A6 /* ProxyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProxyCore;
+		};
+		DDC8FD622DBCC401E497589A /* ProxyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProxyCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7FA5FB810CD14E3EF2830B5F /* Project object */;
+}

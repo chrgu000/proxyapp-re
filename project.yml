@@ -1,0 +1,132 @@
+name: ProxyApp
+options:
+  bundleIdPrefix: app.proxyapp
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+packages:
+  ProxyCore:
+    path: ProxyCore
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  ProxyApp:
+    type: application
+    platform: iOS
+    sources:
+      - ProxyApp
+      - Resources
+    dependencies:
+      - package: ProxyCore
+      - target: PacketTunnel
+      - target: ProxyWidget
+      - target: ProxyToday
+      - target: ProxyIntents
+      - target: ProxyShortcuts
+    entitlements:
+      path: ProxyApp/ProxyApp.entitlements
+    info:
+      path: ProxyApp/Info.plist
+      properties:
+        CFBundleDisplayName: ProxyApp
+        UILaunchScreen: {}
+        BGTaskSchedulerPermittedIdentifiers:
+          - app.proxyapp.client.subscribe
+        UIBackgroundModes:
+          - processing
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: app.proxyapp.client
+  PacketTunnel:
+    type: app-extension
+    platform: iOS
+    sources:
+      - PacketTunnel
+    dependencies:
+      - package: ProxyCore
+    entitlements:
+      path: PacketTunnel/PacketTunnel.entitlements
+    info:
+      path: PacketTunnel/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.networkextension.packet-tunnel
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).PacketTunnelProvider
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: app.proxyapp.client.tunnel
+      APPLICATION_EXTENSION_API_ONLY: YES
+  ProxyWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - ProxyWidget
+    dependencies:
+      - package: ProxyCore
+    entitlements:
+      path: ProxyWidget/ProxyWidget.entitlements
+    info:
+      path: ProxyWidget/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: app.proxyapp.client.widget
+      APPLICATION_EXTENSION_API_ONLY: YES
+  ProxyToday:
+    type: app-extension
+    platform: iOS
+    sources:
+      - ProxyToday
+    dependencies:
+      - package: ProxyCore
+    entitlements:
+      path: ProxyToday/ProxyToday.entitlements
+    info:
+      path: ProxyToday/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widget-extension
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).TodayViewController
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: app.proxyapp.client.today
+      APPLICATION_EXTENSION_API_ONLY: YES
+  ProxyIntents:
+    type: app-extension
+    platform: iOS
+    sources:
+      - ProxyIntents
+    dependencies:
+      - package: ProxyCore
+    entitlements:
+      path: ProxyIntents/ProxyIntents.entitlements
+    info:
+      path: ProxyIntents/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.intents-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).IntentHandler
+          NSExtensionAttributes:
+            IntentsSupported:
+              - INSendMessageIntent
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: app.proxyapp.client.intents
+      APPLICATION_EXTENSION_API_ONLY: YES
+  ProxyShortcuts:
+    type: app-extension
+    platform: iOS
+    sources:
+      - ProxyShortcuts
+    dependencies:
+      - package: ProxyCore
+    entitlements:
+      path: ProxyShortcuts/ProxyShortcuts.entitlements
+    info:
+      path: ProxyShortcuts/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.appintents-extension
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: app.proxyapp.client.shortcuts
+      APPLICATION_EXTENSION_API_ONLY: YES
