@@ -1,7 +1,7 @@
 # ProxyApp iOS 原创客户端设计
 
 日期：2026-12-29  
-状态：待用户审阅  
+状态：已确认  
 依据：`AGENTS.md`、`docs/00-overview.md`、`docs/01-modules.md`、`docs/02-config-format.md`、`docs/03-flows.md`，以及已确认的讨论结论。
 
 ## 1. 目标
