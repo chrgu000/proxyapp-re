@@ -55,6 +55,17 @@ public struct SharedStore: Sendable {
         try Data(contentsOf: nodesURL)
     }
 
+    public func writeCatalog(_ catalog: NodeCatalog) throws {
+        try writeNodes(try JSONEncoder().encode(catalog))
+    }
+
+    public func readCatalog() throws -> NodeCatalog {
+        guard FileManager.default.fileExists(atPath: nodesURL.path) else {
+            return NodeCatalog()
+        }
+        return try JSONDecoder().decode(NodeCatalog.self, from: readNodes())
+    }
+
     public func writeSubscriptions(_ data: Data) throws {
         try prepare()
         try data.write(to: subscriptionsURL, options: .atomic)
